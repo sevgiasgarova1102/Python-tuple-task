@@ -1,0 +1,42 @@
+#21 n = [1, 2, 3, 4]
+    n.remove(3)
+    print(n)
+    
+#22 n = [1, 2, 3, 4]
+    n.pop()
+    print(n)
+
+#23 n = [1, 2, 3, 4]
+    n.pop(1)
+    print(n)
+    
+#24 n = [1, 2, 3, 4]
+    del n[0]
+    print(n)
+
+#25 n = [1, 2, 3, 4]
+    n.clear()
+    print(n)  
+
+#26 n = [10, 20, 30]
+    for i in n:
+    print(i) 
+
+#27 n = [10, 20, 30]
+    for i in range(len(n)):
+        print(n[i])    
+
+#28 n = [10, 20, 30]
+    i = 0
+    while i < len(n):
+        print(n[i])
+        i += 1 
+
+#29 n = ["a", "b", "c"]
+    for index, value in enumerate(n):
+        print(index, value) 
+
+#30 n = [10, 20, 30, 40, 50]
+    for i in range(len(n)):
+        if i % 2 == 0:
+            print(n[i])        
