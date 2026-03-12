@@ -1,0 +1,58 @@
+#41 
+n = [1, 2, 3]
+kopya = n.copy()
+n[0] = 100
+print(n)
+print(kopya)
+
+#42 
+n = [1, 2, 3]
+kopya = list(n)
+print(kopya)
+
+#43 
+n = [1, 2, 3]
+kopya = n[:]
+print(kopya)
+
+#44
+n = [1, 2, 3]
+kopya = n
+n[0] = 100
+print(n)
+print(kopya)
+
+#45 
+?
+
+#46
+n = [1, 2, 3]
+m = [4, 5, 6]
+result = n + m
+print(result)
+
+#47
+n = [1, 2, 3]
+m = [4, 5, 6]
+n.extend(m)
+print(n)
+
+#48
+n = [1, 2, 3]
+m = [4, 5, 6]
+for i in m:
+    n.append(i)
+print(n)
+
+#49
+n = [1, 2, 3]
+result = n * 3
+print(result)
+
+#50
+n = [1, 2, 3]
+m = [4, 5, 6]
+yeni = n + m
+n.extend(m)
+print(yeni)
+print(n)
