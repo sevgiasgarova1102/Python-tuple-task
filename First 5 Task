@@ -1,0 +1,16 @@
+#1. my_list = ["Sevgi", 11, True]
+    print(my_list)
+
+#2. my_list = [1, 2, 3]
+    print(type(my_list))
+
+#3. n = [10, 20, 30, 40]
+    print(len(n))
+
+#4. my_list = [1, 2, 3]
+    my_list[0] = 100
+    print(my_list)
+
+#5. list1 = [1, 2, 3]
+    list2 = [1, 2, 3]
+    print(list1 == list2)
